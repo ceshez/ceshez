@@ -1,131 +1,86 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Carlos Sánchez — Full-stack product developer from Costa Rica" width="100%" />
+  <img src="./assets/header.svg" alt="Carlos Sánchez — Full Stack & Web3 Developer" width="100%" />
 </p>
 
 <p align="center">
-  <a href="mailto:carlossanchezher10@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Escríbeme-5CE1A3?style=flat-square&logo=gmail&logoColor=07111F" alt="Email" />
-  </a>
-  <a href="https://github.com/ceshez?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-Ver_proyectos-7C8CF8?style=flat-square&logo=github&logoColor=white" alt="GitHub projects" />
-  </a>
-  <img src="https://img.shields.io/badge/Costa_Rica-UTC--6-17263C?style=flat-square&logo=googlemaps&logoColor=5CE1A3" alt="Costa Rica" />
+  <a href="https://www.linkedin.com/in/carlos-s%C3%A1nchezz/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/CarloSanchezDev"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.instagram.com/carlossanchhh/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://discord.com/users/xcarlossanchez0904"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="mailto:carlossanchezher10@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
-
-## Hola, soy Carlos
-
-Construyo productos web de principio a fin. Mi trabajo reciente vive donde una interfaz clara se encuentra con sistemas que deben hacer cosas reales: **mover pagos, analizar video, publicar sitios, proteger datos y coordinar acuerdos digitales**.
-
-He trabajado con pagos grupales sobre Nimiq, contratos y escrow en Stellar, autenticación con wallets, visión computacional aplicada al fútbol y herramientas no-code para PYMEs. Me gusta entender el flujo completo, convertirlo en una arquitectura manejable y llevarlo hasta una experiencia que alguien pueda usar.
-
-> Mi norte: hacer que la tecnología compleja se sienta simple, verificable y útil.
-
-## Trabajo seleccionado
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>◈ Arka</h3>
-      <p>Pagos grupales con Nimiq: enlaces y QR para invitar, cuatro formas de dividir gastos, contribuciones confirmadas en red y pago final al comercio.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>Nimiq Pay</code> <code>Supabase</code></p>
-      <p><a href="https://github.com/ceshez/arka">Código</a> · <a href="https://arka-nimiq.vercel.app">Demo</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>◉ DRIVXIS</h3>
-      <p>Plataforma de análisis de fútbol que convierte videos de partidos en información táctica y física mediante un pipeline de procesamiento con YOLO y OpenCV.</p>
-      <p><code>Next.js</code> <code>Python</code> <code>YOLO</code> <code>PostgreSQL</code></p>
-      <p><a href="https://github.com/ceshez/DRIVXIS-Plataforma-de-analisis-de-futbol">Código</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>✦ GENIO</h3>
-      <p>Constructor visual no-code para que PYMEs y emprendedores creen sitios mediante drag & drop, componentes configurables y persistencia de sus diseños.</p>
-      <p><code>Next.js</code> <code>Puck</code> <code>Prisma</code> <code>Tailwind CSS</code></p>
-      <p><a href="https://github.com/ceshez/ExpoGenio2025">Código</a> · <a href="https://genio-flame.vercel.app">Demo</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>↗ StelloPay</h3>
-      <p>Experiencia de nómina y pagos con wallet: dashboard tipado, flujos accesibles, autenticación por firma y una API con validación, rate limiting y controles de seguridad.</p>
-      <p><code>Next.js</code> <code>Express</code> <code>Drizzle</code> <code>Playwright</code></p>
-      <p><a href="https://github.com/ceshez/stellopay-frontend">Frontend</a> · <a href="https://github.com/ceshez/stellopay-backend">Backend</a> · <a href="https://stellopay-frontend-gamma.vercel.app">Demo</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>◇ Thalos</h3>
-      <p>Backend para acuerdos digitales y escrow en Stellar: autorización por participante, disputas, notificaciones y relay seguro hacia Trustless Work.</p>
-      <p><code>NestJS</code> <code>Stellar</code> <code>Supabase</code> <code>Swagger</code></p>
-      <p><a href="https://github.com/ceshez/ThalosBackend">Código</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>◌ Wrapped Pi</h3>
-      <p>Contratos Soroban y diseño operativo para un token puente en Stellar, incluyendo tooling y documentación para pruebas de reserva firmadas.</p>
-      <p><code>Rust</code> <code>Soroban</code> <code>Stellar</code> <code>Node.js</code></p>
-      <p><a href="https://github.com/ceshez/Wpi">Código</a></p>
-    </td>
+    <td width="62%" valign="top">
+
+## Hey, I'm Carlos 🦇
+
+Developer from **Costa Rica** 🇨🇷 who likes taking messy, complex tech and turning it into something people can actually use. Payments, smart contracts, wallets, computer vision: if it's hard to explain, I want to build the version that feels simple.
+
+### What I'm up to
+
+- 🔨 Building **[Zyphen](https://github.com/zyphen-app)** and shipping products with **[Klashka Group](https://github.com/Klashka-Group)**.
+- 🛰️ Made **[Soroban Pulse](https://github.com/ceshez/soroban-pulse)** so Stellar devs can check contract TTL and debug transactions without the headache.
+- 💸 Made **[Arka](https://github.com/ceshez/arka)**, a way to split group payments with Nimiq Pay.
+- 🤝 60+ merged PRs in open-source projects, mostly around Stellar.
+- ⚽ Football fan, so I trained YOLO to read match videos and turn them into stats.
+- 🌱 Learning: deeper Rust and Soroban, and AI agents that can handle money safely.
+
+</td>
+    <td width="38%" valign="middle" align="center">
+      <img src="./assets/side.jpg" alt="Profile art" width="100%" />
+</td>
   </tr>
 </table>
 
-## Colaboración y código abierto
+## Tech Stack
 
-También construyo dentro de repos compartidos. Mis pull requests públicos muestran trabajo en producto, infraestructura, pruebas e integraciones blockchain:
-
-| Ecosistema | Aporte |
-|---|---|
-| **Thalos Infrastructure** | Suite end-to-end para validar la integración completa con Trustless Work. [Ver PR →](https://github.com/Thalos-Infrastructure/ThalosBackend/pull/108) |
-| **StelloPay** | Persistencia de navegación móvil y modo dry-run para migraciones del backend. [Frontend →](https://github.com/Stellopay/stellopay-frontend/pull/668) · [Backend →](https://github.com/Stellopay/stellopay-backend/pull/146) |
-| **Pi DeFi / Wpi** | Scripts reproducibles para desplegar contratos en Stellar. [Ver PR →](https://github.com/Pi-Defi-world/Wpi/pull/53) |
-| **IDIO** | Recibos y verificación de transacciones, i18n y refactor del flujo de autenticación. [Ver trabajo →](https://github.com/josueazc/IDIO/pulls?q=is%3Apr+author%3Aceshez) |
-| **Velar** | Conexión de wallet, unificación del login, mejoras visuales, reintentos de API y orquestación del entorno local. [Ver trabajo →](https://github.com/Velar-Bonds/Velar/pulls?q=is%3Apr+author%3Aceshez) |
-| **StarShop** | Integración del contrato de escrow para pagos del marketplace. [Ver PR →](https://github.com/StarShopCr/StarShop-Frontend/pull/316) |
-
-## Mi caja de herramientas
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-07111F?style=flat-square&logo=typescript&logoColor=5CE1A3" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-07111F?style=flat-square&logo=react&logoColor=5CE1A3" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-07111F?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-07111F?style=flat-square&logo=nodedotjs&logoColor=5CE1A3" alt="Node.js" />
-  <img src="https://img.shields.io/badge/NestJS-07111F?style=flat-square&logo=nestjs&logoColor=E0234E" alt="NestJS" />
-  <img src="https://img.shields.io/badge/Python-07111F?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" />
-  <img src="https://img.shields.io/badge/Rust-07111F?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+### Backend
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,express,python,django,rust&perline=10" alt="Backend" />
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-17263C?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Prisma-17263C?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
-  <img src="https://img.shields.io/badge/Supabase-17263C?style=flat-square&logo=supabase&logoColor=5CE1A3" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-17263C?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Vitest-17263C?style=flat-square&logo=vitest&logoColor=6E9F18" alt="Vitest" />
-  <img src="https://img.shields.io/badge/Playwright-17263C?style=flat-square&logo=playwright&logoColor=5CE1A3" alt="Playwright" />
-  <img src="https://img.shields.io/badge/Vercel-17263C?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+### Frontend
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,vite,tailwind,threejs,astro,html,css&perline=10" alt="Frontend" />
 </p>
 
-**Dominios que estoy explorando y construyendo:** Stellar/Soroban, Nimiq, Starknet, contratos inteligentes, pagos digitales, visión computacional, sistemas no-code y experiencias web accesibles.
-
-## Cómo trabajo
-
-1. **Empiezo por el recorrido real.** Antes de elegir herramientas, defino quién usa el producto, qué intenta completar y dónde puede fallar.
-2. **Construyo cortes verticales.** Conecto interfaz, API, datos e integración externa temprano para validar el sistema completo.
-3. **Hago explícitos los límites.** Tipos, esquemas, DTOs, permisos y estados de error forman parte del diseño, especialmente cuando hay dinero o identidad.
-4. **Verifico antes de entregar.** Type-checking, lint, pruebas unitarias/E2E y builds reproducibles acompañan el desarrollo.
-5. **Documento decisiones, no solo comandos.** Dejo arquitectura, contratos, riesgos y próximos pasos visibles para que el proyecto pueda seguir creciendo.
-
-## Cómo soy como desarrollador
-
-Soy curioso entre disciplinas y práctico al construir. Puedo pasar de pulir una interacción responsive a diseñar un flujo de firma con wallet o un worker de visión computacional, pero mantengo el mismo criterio: **claridad para la persona, límites seguros para el sistema y una ruta concreta hacia producción**.
-
-También me interesa crear desde Costa Rica para problemas cercanos: herramientas accesibles para negocios, experiencias financieras más comprensibles y productos que conviertan datos complejos en decisiones útiles.
-
-## Hablemos
-
-Si estás trabajando en un producto web, pagos digitales, blockchain aplicada o una idea que necesite bajar de concepto a sistema, puedes encontrarme aquí:
-
-<p>
-  <a href="mailto:carlossanchezher10@gmail.com"><strong>carlossanchezher10@gmail.com</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/ceshez"><strong>github.com/ceshez</strong></a>
+### Databases
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,prisma,supabase,mongodb,sqlite&perline=10" alt="Databases" />
 </p>
 
-<sub>Diseñado y mantenido por Carlos Sánchez · Costa Rica</sub>
+### Web3
+<p align="center">
+  <img src="https://img.shields.io/badge/Stellar-000000?style=for-the-badge&logo=stellar&logoColor=white" alt="Stellar" />
+  <img src="https://img.shields.io/badge/Soroban-7D00FF?style=for-the-badge&logo=stellar&logoColor=white" alt="Soroban" />
+  <img src="https://img.shields.io/badge/Rust-B7410E?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Nimiq-F5C518?style=for-the-badge" alt="Nimiq" />
+  <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity" />
+</p>
+
+### Tools
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,vitest,jest,bun,figma,vscode&perline=10" alt="Tools" />
+</p>
+
+## GitHub Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ceshez&theme=dark&hide_border=true&background=0D0D0F&ring=E4E4E7&fire=FFFFFF&currStreakLabel=E4E4E7&sideLabels=A1A1AA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=71717A&stroke=3F3F46" alt="GitHub streak" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ceshez&theme=dark" alt="Top languages by repo" height="180" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ceshez&theme=dark" alt="Top languages by commit" height="180" />
+</p>
+
+## Let's Talk
+
+<p align="center">Got an idea, a bug that won't die, or something you want to build together? Reach out.</p>
+
+<p align="center">
+  <a href="mailto:carlossanchezher10@gmail.com"><img src="https://img.shields.io/badge/Email_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+  <a href="https://www.linkedin.com/in/carlos-s%C3%A1nchezz/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/CarloSanchezDev"><img src="https://img.shields.io/badge/Follow_on_X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+</p>
