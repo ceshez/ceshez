@@ -21,8 +21,6 @@ Developer from **Costa Rica** 🇨🇷 who likes taking messy, complex tech and 
 ### What I'm up to
 
 - 🔨 Building **[Zyphen](https://github.com/zyphen-app)** and shipping products with **[Klashka Group](https://github.com/Klashka-Group)**.
-- 🛰️ Made **[Soroban Pulse](https://github.com/ceshez/soroban-pulse)** so Stellar devs can check contract TTL and debug transactions without the headache.
-- 💸 Made **[Arka](https://github.com/ceshez/arka)**, a way to split group payments with Nimiq Pay.
 - 🤝 60+ merged PRs in open-source projects, mostly around Stellar.
 - ⚽ Football fan, so I trained YOLO to read match videos and turn them into stats.
 - 🌱 Learning: deeper Rust and Soroban, and AI agents that can handle money safely.
