@@ -65,16 +65,6 @@ Developer from **Costa Rica** 🇨🇷 who likes taking messy, complex tech and 
   <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,vitest,jest,bun,figma,vscode&perline=10" alt="Tools" />
 </p>
 
-## GitHub Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ceshez&theme=dark&hide_border=true&background=0D0D0F&ring=E4E4E7&fire=FFFFFF&currStreakLabel=E4E4E7&sideLabels=A1A1AA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=71717A&stroke=3F3F46" alt="GitHub streak" />
-</p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ceshez&theme=dark" alt="Top languages by repo" height="180" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ceshez&theme=dark" alt="Top languages by commit" height="180" />
-</p>
-
 ## Let's Talk
 
 <p align="center">Got an idea, a bug that won't die, or something you want to build together? Reach out.</p>
